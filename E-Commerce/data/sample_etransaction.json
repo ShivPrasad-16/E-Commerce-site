@@ -1,0 +1,52 @@
+{
+  "store": "Relience Digitals",
+  "purpose": "Written E-Transaction Record for Viva Demonstration",
+  "transaction": {
+    "transactionId": "TXN-RD-20261126-482910",
+    "orderId": "ORD-RD-20261126-193842",
+    "timestamp": "2026-11-26T09:15:00.000Z",
+    "status": "CAPTURED",
+    "customer": {
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@reliencedigitals.in",
+      "phone": "9876543210",
+      "address": "42 Tech Park Road, Bengaluru",
+      "pincode": "560001"
+    },
+    "items": [
+      {
+        "productId": "MOB-101",
+        "name": "Galaxy S25 Ultra 5G",
+        "brand": "Samsung",
+        "className": "FlagshipPhone",
+        "unitPrice": 124999,
+        "unitDiscount": 3750,
+        "unitFinalPrice": 121249,
+        "quantity": 1,
+        "lineTotal": 121249
+      }
+    ],
+    "pricing": {
+      "itemCount": 1,
+      "baseSubtotal": 124999,
+      "tierDiscount": 3750,
+      "promoCode": "RELIENCE10",
+      "promoDiscount": 5000,
+      "taxableAmount": 116249,
+      "gstRate": 0.18,
+      "gstAmount": 20925,
+      "grandTotal": 137174
+    },
+    "payment": {
+      "success": true,
+      "method": "UPI Instant Pay",
+      "className": "UPIPayment",
+      "provider": "Relience SecurePay v2.4",
+      "reference": "aarav@okicici",
+      "fee": 0,
+      "chargedAmount": 137174,
+      "status": "CAPTURED",
+      "authorizedAt": "2026-11-26T09:15:00.000Z"
+    }
+  }
+}

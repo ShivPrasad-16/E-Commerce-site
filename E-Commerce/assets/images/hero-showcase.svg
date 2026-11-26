@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" width="520" height="420">
+  <defs>
+    <linearGradient id="phoneBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#2563eb" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <circle cx="260" cy="210" r="165" fill="#3b82f6" opacity="0.14"/>
+  <circle cx="260" cy="210" r="120" fill="#06b6d4" opacity="0.12"/>
+
+  <!-- Secondary angled phone -->
+  <g transform="translate(88, 65) rotate(-10)">
+    <rect x="0" y="0" width="150" height="295" rx="26" fill="#0f172a" stroke="#64748b" stroke-width="3"/>
+    <rect x="8" y="8" width="134" height="279" rx="20" fill="#1e293b"/>
+    <circle cx="38" cy="38" r="10" fill="#020617" stroke="#475569" stroke-width="2"/>
+    <circle cx="38" cy="64" r="10" fill="#020617" stroke="#475569" stroke-width="2"/>
+    <circle cx="38" cy="90" r="10" fill="#020617" stroke="#475569" stroke-width="2"/>
+  </g>
+
+  <!-- Primary flagship phone -->
+  <g filter="url(#glow)" transform="translate(190, 38) rotate(5)">
+    <rect x="0" y="0" width="185" height="340" rx="30" fill="#020617" stroke="#93c5fd" stroke-width="3.5"/>
+    <rect x="9" y="9" width="167" height="322" rx="23" fill="url(#phoneBody)"/>
+    <rect x="9" y="9" width="167" height="160" rx="23" fill="url(#glass)"/>
+    <!-- Dynamic pill -->
+    <rect x="65" y="18" width="55" height="14" rx="7" fill="#020617"/>
+    <!-- UI preview widgets inside phone -->
+    <rect x="24" y="54" width="137" height="62" rx="14" fill="rgba(255,255,255,0.16)"/>
+    <text x="36" y="78" fill="#ffffff" font-family="Segoe UI, Arial" font-size="11" font-weight="700">RELIENCE DIGITALS</text>
+    <text x="36" y="98" fill="#bae6fd" font-family="Segoe UI, Arial" font-size="14" font-weight="800">5G Flagship Sale</text>
+    <rect x="24" y="130" width="64" height="64" rx="12" fill="rgba(15,23,42,0.55)"/>
+    <rect x="97" y="130" width="64" height="64" rx="12" fill="rgba(15,23,42,0.55)"/>
+    <text x="34" y="160" fill="#38bdf8" font-family="Segoe UI, Arial" font-size="10" font-weight="700">OOP</text>
+    <text x="34" y="176" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="9">Polymorphic</text>
+    <text x="107" y="160" fill="#34d399" font-family="Segoe UI, Arial" font-size="10" font-weight="700">E-TXN</text>
+    <text x="107" y="176" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="9">Instant Pay</text>
+    <rect x="24" y="210" width="137" height="44" rx="12" fill="#ffffff"/>
+    <text x="92" y="237" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Arial" font-size="12" font-weight="700">Buy Now • UPI / Card</text>
+    <rect x="64" y="314" width="56" height="4" rx="2" fill="#ffffff" opacity="0.7"/>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 320" width="300" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#f8fafc" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="300" height="320" rx="20" fill="url(#bg)"/>
+  <circle cx="240" cy="60" r="70" fill="#f8fafc" opacity="0.12"/>
+  <circle cx="60" cy="260" r="65" fill="#f8fafc" opacity="0.10"/>
+
+  <!-- Back body -->
+  <g filter="url(#shadow)">
+    <rect x="86" y="56" width="128" height="220" rx="22" fill="#475569" stroke="#cbd5e1" stroke-width="3"/>
+    
+        <rect x="104" y="78" width="46" height="46" rx="14" fill="#0f172a" stroke="#e2e8f0" stroke-width="2"/>
+        <circle cx="120" cy="94" r="8" fill="#020617" stroke="#94a3b8" stroke-width="1.5"/>
+        <circle cx="136" cy="110" r="8" fill="#020617" stroke="#94a3b8" stroke-width="1.5"/>
+        <!-- Glyph LED arcs -->
+        <path d="M 162 84 A 34 34 0 0 1 186 126" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M 114 148 A 42 42 0 0 0 186 148" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+        <line x1="150" y1="200" x2="150" y2="236" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="150" cy="248" r="3" fill="#ffffff"/>
+        
+    <!-- Front edge peek -->
+    <rect x="176" y="72" width="60" height="196" rx="14" fill="url(#screen)" stroke="#cbd5e1" stroke-width="2" opacity="0.96"/>
+    <circle cx="206" cy="83" r="2.5" fill="#020617"/>
+    <rect x="190" y="256" width="32" height="3" rx="1.5" fill="#ffffff" opacity="0.65"/>
+  </g>
+
+  <text x="20" y="34" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2">NOTHING</text>
+  <text x="150" y="302" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">(3a) Pro</text>
+</svg>

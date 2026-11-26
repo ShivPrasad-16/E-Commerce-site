@@ -1,0 +1,89 @@
+/* Relience Digitals - Custom Stylesheet complementing Tailwind CSS */
+
+:root {
+  --brand-primary: #0f172a;
+  --brand-accent: #2563eb;
+  --brand-glow: rgba(37, 99, 235, 0.25);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Subtle glassmorphism header */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Hero mesh gradient */
+.hero-mesh {
+  background:
+    radial-gradient(circle at 18% 20%, rgba(59, 130, 246, 0.28), transparent 45%),
+    radial-gradient(circle at 82% 28%, rgba(14, 165, 233, 0.22), transparent 40%),
+    radial-gradient(circle at 50% 85%, rgba(99, 102, 241, 0.18), transparent 45%),
+    linear-gradient(135deg, #060b19 0%, #0f172a 55%, #172554 100%);
+}
+
+/* Card hover elevation */
+.product-card {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 35px -12px rgba(15, 23, 42, 0.14);
+}
+
+/* Drawer slide transitions */
+.drawer-panel {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Live pulse indicator for Dynamic State badges */
+@keyframes softPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.55; transform: scale(1.18); }
+}
+
+.dynamic-dot {
+  animation: softPulse 1.8s infinite ease-in-out;
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Print styles for E-Transaction Receipt */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #receipt-printable, #receipt-printable * {
+    visibility: visible;
+  }
+  #receipt-printable {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+  }
+}
